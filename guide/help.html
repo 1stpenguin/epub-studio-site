@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>문제가 생겼을 때 - ePub Studio 사용 안내</title>
+<meta name="description" content="자주 묻는 질문과 오류 코드">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{document.documentElement.dataset.os=localStorage.getItem("os")||(/Mac|iPhone|iPad/.test(navigator.userAgent)?"mac":"win")}catch(e){document.documentElement.dataset.os="win"}</script>
+</head>
+<body data-base="../">
+<header class="top">
+  <a class="brand" href="../">ePub Studio</a>
+  <nav><a href="../guide/" aria-current="page">사용 안내</a><a href="../rules">제작 규칙</a></nav>
+  <div class="find"><input id="q" type="search" placeholder="사용법 찾기" aria-label="사용법 찾기" autocomplete="off"><div id="hits" hidden></div><p id="found" class="sr" role="status"></p></div>
+  <div class="os" role="group" aria-label="단축키 표시"><button type="button" data-os="win">윈도우</button><button type="button" data-os="mac">맥</button></div>
+</header>
+<main><div class="guide"><nav class="side-nav" aria-label="사용 안내"><ul><li><a href="install">설치와 첫 실행</a></li><li><a href="./">첫 책 만들기</a></li><li><a href="screen">화면 둘러보기</a></li><li><a href="import">원고 불러오기</a></li><li><a href="pages">페이지와 목차</a></li><li><a href="text">글 꾸미기</a></li><li><a href="objects">그림·표·텍스트 상자·가로줄</a></li><li><a href="notes">주석·링크·책갈피</a></li><li><a href="bookinfo">표지·메타데이터·판권</a></li><li><a href="check">미리보기와 파일 검수</a></li><li><a href="export">EPUB과 PDF로 내보내기</a></li><li><a href="code">코드 보기</a></li><li><a href="save">저장과 백업</a></li><li><a href="help" aria-current="page">문제가 생겼을 때</a><ol><li><a href="#내보내기안됨">내보내기가 되지 않습니다</a></li><li><a href="#목차에없음">제목이 목차에 나오지 않습니다</a></li><li><a href="#번호목록">번호 목록이 1부터 다시 시작합니다</a></li><li><a href="#글꼴다름">뷰어에서 글꼴이 다르게 보입니다</a></li><li><a href="#파일안열림">프로젝트 파일이 열리지 않습니다</a></li><li><a href="#저장안됨">저장하지 못했다고 나옵니다</a></li><li><a href="#오류코드">오류 코드가 나왔습니다</a></li></ol></li><li><a href="keys">단축키 모음</a></li></ul></nav><article><header class="page-head"><h1>문제가 생겼을 때</h1></header><p class="lead">자주 겪는 일을 모았습니다. 위의 찾기 칸에 안내 제목이나 기능 이름을 적으면 모든 안내에서 찾습니다.</p>
+
+<section class="step" id="내보내기안됨"><h2><i>1</i>내보내기가 되지 않습니다</h2>
+<p>표지를 넣었는지 먼저 확인하세요. 표지가 있는데도 되지 않으면 <b class="ui">파일 검수</b>를 눌러 <b class="ui">바로 고칠 항목</b>을 봅니다. 비어 있는 주석이나 끊어진 링크도 내보내기를 막습니다. 고치는 방법은 <a href="check#결과읽기">결과 읽기</a>에 있습니다.</p>
+</section>
+
+<section class="step" id="목차에없음"><h2><i>2</i>제목이 목차에 나오지 않습니다</h2>
+<p>글자를 크고 굵게 꾸민 것만으로는 제목이 되지 않습니다. 그 줄에 커서를 두고 <span class="key win"><kbd>Ctrl</kbd><kbd>1</kbd></span><span class="key mac"><kbd>⌘</kbd><kbd>1</kbd></span>을 누르세요. 책 탐색기에 보이는 제목만 목차에 들어갑니다.</p>
+</section>
+
+<section class="step" id="번호목록"><h2><i>3</i>번호 목록이 1부터 다시 시작합니다</h2>
+<p>번호 목록은 언제나 1부터 셉니다. 중간에 설명을 끼워 이어 가고 싶다면, 설명을 앞 항목 안에 <kbd>Shift</kbd><kbd>Enter</kbd>로 줄을 바꿔 적거나 번호를 글자로 직접 적으세요.</p>
+</section>
+
+<section class="step" id="글꼴다름"><h2><i>4</i>뷰어에서 글꼴이 다르게 보입니다</h2>
+<p>독자가 뷰어에서 다른 글꼴을 골라 두었을 수 있습니다. 뷰어의 글꼴 설정을 출판사 글꼴이나 원본으로 바꾸고 다시 보세요. 이 이름은 뷰어마다 다릅니다.</p>
+<p>몇 글자만 다르다면 책의 글꼴에 없는 문자일 수 있습니다. <b class="ui">파일 검수</b>가 그런 문자를 찾아 줍니다.</p>
+</section>
+
+<section class="step" id="파일안열림"><h2><i>5</i>프로젝트 파일이 열리지 않습니다</h2>
+<p>외장 드라이브나 구글 드라이브가 연결되어 있는지 확인하세요. 파일을 옮겼거나 이름을 바꿨다면 <b class="ui">프로젝트 열기</b>로 직접 고릅니다. 손상된 파일이라고 나오면 같은 폴더의 백업 파일을 <a href="save#자동백업">되돌리는 방법</a>으로 열어 보세요.</p>
+</section>
+
+<section class="step" id="저장안됨"><h2><i>6</i>저장하지 못했다고 나옵니다</h2>
+<p>저장한 폴더가 그대로 있는지, 디스크에 빈 자리가 있는지 확인하고 <span class="key win"><kbd>Ctrl</kbd><kbd>S</kbd></span><span class="key mac"><kbd>⌘</kbd><kbd>S</kbd></span>를 누르세요. 저장될 때까지 창을 닫지 마세요.</p>
+<p>그래도 되지 않으면 <b class="ui">파일</b> 화면의 <b class="ui">백업본 저장</b>을 눌러 다른 폴더에 저장합니다. 저장된 사본을 열어 작업을 이어 가면 됩니다. <b class="ui">다른 이름으로 저장</b>은 지금 파일부터 저장한 뒤에 움직이므로 이때는 쓸 수 없습니다.</p>
+</section>
+
+<section class="step" id="오류코드"><h2><i>7</i>오류 코드가 나왔습니다</h2>
+<p>앱이 원인을 바로 알 수 없는 오류에는 <code>EX-01-3F2A</code> 같은 코드가 붙습니다. <b class="ui">오류 내용 복사</b>를 누르고 그 내용을 <a href="mailto:1stpenguin.epub@gmail.com">1stpenguin.epub@gmail.com</a>로 보내 주세요. 화면 사진을 함께 보내면 더 좋습니다. 원고의 글과 그림은 담기지 않지만 책 속의 파일 이름은 들어갈 수 있으니, 보내기 전에 한번 읽어 보세요.</p>
+<table><thead><tr><th>코드의 앞부분</th><th>무엇을 하다가</th><th>먼저 해 볼 일</th></tr></thead><tbody>
+<tr><td>NW-20, EX-20, PD-20</td><td>고른 곳에 파일을 저장하지 못함</td><td>다른 폴더를 골라 다시 저장</td></tr>
+<tr><td>VW-02</td><td>EPUB 파일을 읽지 못함</td><td>파일이 그 자리에 있는지, 드라이브가 연결되어 있는지 확인</td></tr>
+<tr><td>EX-31, CK-31</td><td>책 파일을 검사하는 프로그램이 실행되지 않음</td><td>앱을 다시 설치하고, 같으면 코드를 보내기</td></tr>
+<tr><td>EX-30, CK-30</td><td>책 파일이 표준 검사를 통과하지 못함</td><td>앱의 문제일 가능성이 크므로 코드를 보내기</td></tr>
+<tr><td>그 밖의 EX, CK, PD</td><td>내보내기, 파일 검수, PDF 내보내기</td><td>한 번 더 해 보고, 같으면 코드를 보내기</td></tr>
+<tr><td>PV</td><td>미리보기나 코드 보기에 보여 줄 책을 만듦</td><td>코드를 보내기</td></tr>
+<tr><td>CE</td><td>코드에서 고친 것을 원고에 옮김</td><td>코드를 보내기</td></tr>
+<tr><td>ST, OP, NW-01, 그 밖의 VW</td><td>시작 화면, 책 열기와 만들기, EPUB 불러오기</td><td>앱을 껐다 켜고, 같으면 코드를 보내기</td></tr>
+</tbody></table>
+</section>
+</article></div></main>
+<footer><p>Copyright © 2027 첫번째펭귄랩스. All rights reserved.</p><p>의견 보내기: <a href="mailto:1stpenguin.epub@gmail.com">1stpenguin.epub@gmail.com</a></p></footer>
+<dialog id="big"><button type="button" aria-label="닫기">✕</button><div></div></dialog>
+<script src="../assets/search.js"></script>
+<script src="../assets/site.js"></script>
+</body>
+</html>

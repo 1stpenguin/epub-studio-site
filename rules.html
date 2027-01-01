@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제작 규칙 - ePub Studio</title>
+<meta name="description" content="EPUB 파일이 만들어지는 방식과 서점에 낼 때 확인할 것">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{document.documentElement.dataset.os=localStorage.getItem("os")||(/Mac|iPhone|iPad/.test(navigator.userAgent)?"mac":"win")}catch(e){document.documentElement.dataset.os="win"}</script>
+</head>
+<body data-base="">
+<header class="top">
+  <a class="brand" href="./">ePub Studio</a>
+  <nav><a href="guide/">사용 안내</a><a href="rules" aria-current="page">제작 규칙</a></nav>
+  <div class="find"><input id="q" type="search" placeholder="사용법 찾기" aria-label="사용법 찾기" autocomplete="off"><div id="hits" hidden></div><p id="found" class="sr" role="status"></p></div>
+  <div class="os" role="group" aria-label="단축키 표시"><button type="button" data-os="win">윈도우</button><button type="button" data-os="mac">맥</button></div>
+</header>
+<main><div class="guide"><nav class="side-nav" aria-label="제작 규칙"><ol><li><a href="#파일방식">EPUB 파일이 만들어지는 방식</a></li><li><a href="#앱이지키는것">앱이 알아서 지켜 주는 것</a></li><li><a href="#직접챙길것">서점에 낼 때 직접 챙길 것</a></li><li><a href="#뺀기능">일부러 뺀 기능과 이유</a></li></ol></nav><article><header class="page-head"><h1>제작 규칙</h1></header><p class="lead">ePub Studio가 책 파일을 어떤 기준으로 만드는지, 서점에 낼 때 무엇을 직접 챙겨야 하는지 적었습니다.</p>
+
+<section class="step" id="파일방식"><h2><i>1</i>EPUB 파일이 만들어지는 방식</h2>
+<p>EPUB은 여러 파일을 하나로 묶은 꾸러미입니다. 이 앱은 국내 서점이 널리 받는 EPUB 2.0으로 만듭니다.</p>
+<table><thead><tr><th>편집 화면에서</th><th>책 파일에서</th></tr></thead><tbody>
+<tr><td>페이지 한 장</td><td>본문 파일(xhtml) 하나</td></tr>
+<tr><td>페이지의 제목과 단계</td><td>목차 항목 하나, 제목 태그 h1·h2·h3</td></tr>
+<tr><td>문단</td><td>p 태그</td></tr>
+<tr><td>글꼴 크기, 자간, 여백</td><td>em 단위 값. 독자가 글자를 키우면 함께 커집니다</td></tr>
+<tr><td>그림</td><td>PNG나 JPG, 긴 쪽 1500픽셀 이하</td></tr>
+<tr><td>표지</td><td>책의 맨 앞 파일</td></tr>
+<tr><td>메타데이터</td><td>책 정보 파일(opf)</td></tr>
+</tbody></table>
+</section>
+
+<section class="step" id="앱이지키는것"><h2><i>2</i>앱이 알아서 지켜 주는 것</h2>
+<ul>
+<li>페이지의 제목과 순서로 목차를 만듭니다. 본문에서 숨긴 제목도 목차에는 남고, 제목을 비운 페이지는 목차에 넣지 않습니다. 표지, 판권, 책 맨 뒤에 모은 주석도 목차에 넣습니다.</li>
+<li>본문에 실제로 쓴 글꼴만 책에 담아 파일을 가볍게 합니다.</li>
+<li>그림의 크기와 형식을 전자책에 맞게 바꿉니다.</li>
+<li>주석과 본문이 서로 오갈 수 있게 이어 줍니다.</li>
+<li>내보낼 때마다 전자책 표준 검사기(epubcheck)를 돌려, 오류와 경고가 하나도 없는 파일만 저장합니다.</li>
+</ul>
+</section>
+
+<section class="step" id="직접챙길것"><h2><i>3</i>서점에 낼 때 직접 챙길 것</h2>
+<p>아래는 서점에 유통할 책에만 필요합니다. 지키지 않아도 파일은 만들어집니다. 빠진 책 정보, 파일 수, 파일 크기는 앱이 내보내기 완료 창과 파일 검수에서 알려 줍니다.</p>
+<table><thead><tr><th>챙길 것</th><th>기준</th></tr></thead><tbody>
+<tr><td>책 정보</td><td>제목, 지은이, 펴낸곳, 발행일, ISBN을 모두 채웁니다.</td></tr>
+<tr><td>본문 파일 수</td><td>표지와 판권, 주석 파일까지 모두 세어 299개 이하. 국내 주요 서점의 "300개 미만" 기준을 따른 값입니다. 250개까지로 안내하는 서점도 있으니, 아주 긴 책이라면 낼 서점의 기준을 확인하세요.</td></tr>
+<tr><td>본문 파일 하나의 크기</td><td>200KB(20만 바이트) 이하. 국내 주요 서점의 제작 가이드를 따른 값입니다. 넘으면 페이지를 나눕니다.</td></tr>
+<tr><td>글꼴 사용권</td><td>직접 추가한 글꼴은 전자책에 담아 배포해도 되는지 확인합니다.</td></tr>
+<tr><td>글꼴 개수</td><td>10개 이하를 권하는 서점이 있습니다.</td></tr>
+<tr><td>줄 간격</td><td>1.6~1.8을 권하는 서점이 있습니다. 이 앱의 처음 값은 1.9이며 바꿀 수 있습니다.</td></tr>
+<tr><td>긴 주석</td><td>팝업으로 보이는 주석을 1,500자까지로 안내하는 서점이 있습니다.</td></tr>
+</tbody></table>
+<p class="tip">2026년 12월에 국내 주요 전자책 서점이 공개한 제작 가이드를 확인한 내용입니다. 제작 가이드를 공개하지 않는 서점도 있고 기준은 바뀔 수 있으니, 책을 내기 전에 낼 서점의 최신 안내를 확인하세요.</p>
+</section>
+
+<section class="step" id="뺀기능"><h2><i>4</i>일부러 뺀 기능과 이유</h2>
+<p>편집할 때는 멋져 보여도 독자의 기기에서 깨질 수 있는 기능은 넣지 않았습니다.</p>
+<table><thead><tr><th>없는 기능</th><th>이유와 대신할 방법</th></tr></thead><tbody>
+<tr><td>그림과 텍스트 상자를 아무 데나 띄우기</td><td>화면 크기와 글자 크기에 따라 글이 다시 흐르므로 자리가 어긋납니다. 글 사이나 글 옆에 놓으세요.</td></tr>
+<tr><td>머리글, 바닥글, 쪽 번호</td><td>전자책의 쪽은 기기마다 달라 뷰어가 대신 보여 줍니다. PDF에는 쪽 번호를 넣을 수 있습니다.</td></tr>
+<tr><td>페이지 배경색과 배경 그림</td><td>독자가 고른 화면 색에 덮여 보이지 않거나 글을 읽기 어렵게 만듭니다. 강조할 곳은 텍스트 상자에 색을 채우세요.</td></tr>
+<tr><td>인터넷 주소로 가는 링크</td><td>이 앱의 링크는 책 안에서만 움직입니다. 꼭 필요한 주소는 글자로 적어 주세요.</td></tr>
+<tr><td>소리와 동영상</td><td>모든 기기에서 재생된다고 보장할 수 없습니다.</td></tr>
+<tr><td>네 단계 이상의 제목</td><td>목차는 세 단계까지입니다. 더 작은 제목은 꾸민 문단으로 만드세요.</td></tr>
+</tbody></table>
+</section>
+</article></div></main>
+<footer><p>Copyright © 2027 첫번째펭귄랩스. All rights reserved.</p><p>의견 보내기: <a href="mailto:1stpenguin.epub@gmail.com">1stpenguin.epub@gmail.com</a></p></footer>
+<dialog id="big"><button type="button" aria-label="닫기">✕</button><div></div></dialog>
+<script src="assets/search.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>미리보기와 파일 검수 - ePub Studio 사용 안내</title>
+<meta name="description" content="독자 화면으로 보기, 고칠 곳 찾기">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{document.documentElement.dataset.os=localStorage.getItem("os")||(/Mac|iPhone|iPad/.test(navigator.userAgent)?"mac":"win")}catch(e){document.documentElement.dataset.os="win"}</script>
+</head>
+<body data-base="../">
+<header class="top">
+  <a class="brand" href="../">ePub Studio</a>
+  <nav><a href="../guide/" aria-current="page">사용 안내</a><a href="../rules">제작 규칙</a></nav>
+  <div class="find"><input id="q" type="search" placeholder="사용법 찾기" aria-label="사용법 찾기" autocomplete="off"><div id="hits" hidden></div><p id="found" class="sr" role="status"></p></div>
+  <div class="os" role="group" aria-label="단축키 표시"><button type="button" data-os="win">윈도우</button><button type="button" data-os="mac">맥</button></div>
+</header>
+<main><div class="guide"><nav class="side-nav" aria-label="사용 안내"><ul><li><a href="install">설치와 첫 실행</a></li><li><a href="./">첫 책 만들기</a></li><li><a href="screen">화면 둘러보기</a></li><li><a href="import">원고 불러오기</a></li><li><a href="pages">페이지와 목차</a></li><li><a href="text">글 꾸미기</a></li><li><a href="objects">그림·표·텍스트 상자·가로줄</a></li><li><a href="notes">주석·링크·책갈피</a></li><li><a href="bookinfo">표지·메타데이터·판권</a></li><li><a href="check" aria-current="page">미리보기와 파일 검수</a><ol><li><a href="#미리보기">미리보기</a></li><li><a href="#파일검수">파일 검수</a></li><li><a href="#결과읽기">결과 읽기</a></li></ol></li><li><a href="export">EPUB과 PDF로 내보내기</a></li><li><a href="code">코드 보기</a></li><li><a href="save">저장과 백업</a></li><li><a href="help">문제가 생겼을 때</a></li><li><a href="keys">단축키 모음</a></li></ul></nav><article><header class="page-head"><h1>미리보기와 파일 검수</h1></header><p class="lead">내보내기 전에 두 가지를 확인합니다. 독자에게 어떻게 보이는지, 책 파일에 문제가 없는지입니다.</p>
+
+<section class="step" id="미리보기"><h2><i>1</i>미리보기</h2>
+<div class="shot"><ol><li data-n="1"><i>1</i><span><b class="ui">보기</b> 탭의 <b class="ui">미리보기</b>를 누릅니다.</span></li>
+<li data-n="2"><i>2</i><span>스마트폰과 태블릿 화면을 바꿔 가며 봅니다.</span></li>
+<li data-n="3"><i>3</i><span>책 화면의 왼쪽을 누르면 이전 쪽, 오른쪽을 누르면 다음 쪽입니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="편집 화면 옆의 미리보기 크게 보기"><img src="../img/preview.webp" width="1480" height="868" alt="편집 화면 옆의 미리보기" loading="lazy"><span class="mark right" data-n="1" style="left:0.88%;top:9.59%;width:4.14%;height:7.14%"><i>1</i></span><span class="mark" data-n="2" style="left:69.59%;top:24.19%;width:5.83%;height:3.13%"><i>2</i></span><span class="mark" data-n="3" style="left:76.48%;top:40.42%;width:15.96%;height:48.39%"><i>3</i></span></button></figure></div>
+<p>독자가 글자를 키웠을 때도 확인해 보세요. <b class="ui">글자</b>, <b class="ui">줄 간격</b>, <b class="ui">여백</b>을 바꿔도 미리보기만 달라지고 책은 그대로입니다.</p>
+<p class="tip">실제 뷰어는 서점마다 조금씩 다릅니다. 표나 글 옆 그림이 많은 책은 서점의 뷰어에서도 열어 보세요.</p>
+</section>
+
+<section class="step" id="파일검수"><h2><i>2</i>파일 검수</h2>
+<div class="shot side"><ol><li><i></i><span>오른쪽 위의 <b class="ui">파일 검수</b>를 누르고 <b class="ui">검수 시작</b>을 누릅니다.</span></li>
+<li><i></i><span>내보낼 때와 똑같은 검사를 미리 해 봅니다. 책 파일은 저장되지 않습니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="파일 검수 결과 크게 보기"><img src="../img/checkup.webp" width="688" height="742" alt="파일 검수 결과" loading="lazy"></button></figure></div>
+</section>
+
+<section class="step" id="결과읽기"><h2><i>3</i>결과 읽기</h2>
+<p><b class="ui">바로 고칠 항목</b>은 고쳐야 내보낼 수 있습니다. 고친 다음 <b class="ui">다시 검수</b>를 누르세요. 표준 검사는 이 항목이 모두 없어진 뒤에 돌아갑니다.</p>
+<table><thead><tr><th>나오는 이유</th><th>고치는 방법</th></tr></thead><tbody>
+<tr><td>표지가 없음</td><td><a href="bookinfo#표지">표지 그림</a>을 넣습니다.</td></tr>
+<tr><td>주석이 비어 있거나 2,000자를 넘음</td><td>내용을 채우거나 줄입니다. 필요 없으면 본문의 주석 번호를 지웁니다.</td></tr>
+<tr><td>책 안 링크가 끊어짐</td><td><a href="notes#끊어진링크">갈 곳을 다시 고르거나 링크를 삭제합니다.</a></td></tr>
+<tr><td>표준 검사를 통과하지 못함</td><td>앱의 문제일 수 있으니 <a href="help#오류코드">오류 코드를 보내 주세요.</a></td></tr>
+</tbody></table>
+<p><b class="ui">확인하면 좋은 항목</b>은 비어 있는 책 정보, 대체 텍스트가 없는 그림, 화질이 낮은 그림, 남아 있는 불러오기 표시, 글꼴에 없는 문자 등입니다. 그대로 두어도 내보낼 수 있습니다.</p>
+</section>
+</article></div></main>
+<footer><p>Copyright © 2027 첫번째펭귄랩스. All rights reserved.</p><p>의견 보내기: <a href="mailto:1stpenguin.epub@gmail.com">1stpenguin.epub@gmail.com</a></p></footer>
+<dialog id="big"><button type="button" aria-label="닫기">✕</button><div></div></dialog>
+<script src="../assets/search.js"></script>
+<script src="../assets/site.js"></script>
+</body>
+</html>

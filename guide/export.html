@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EPUB과 PDF로 내보내기 - ePub Studio 사용 안내</title>
+<meta name="description" content="EPUB 파일 만들기, PDF 만들기">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{document.documentElement.dataset.os=localStorage.getItem("os")||(/Mac|iPhone|iPad/.test(navigator.userAgent)?"mac":"win")}catch(e){document.documentElement.dataset.os="win"}</script>
+</head>
+<body data-base="../">
+<header class="top">
+  <a class="brand" href="../">ePub Studio</a>
+  <nav><a href="../guide/" aria-current="page">사용 안내</a><a href="../rules">제작 규칙</a></nav>
+  <div class="find"><input id="q" type="search" placeholder="사용법 찾기" aria-label="사용법 찾기" autocomplete="off"><div id="hits" hidden></div><p id="found" class="sr" role="status"></p></div>
+  <div class="os" role="group" aria-label="단축키 표시"><button type="button" data-os="win">윈도우</button><button type="button" data-os="mac">맥</button></div>
+</header>
+<main><div class="guide"><nav class="side-nav" aria-label="사용 안내"><ul><li><a href="install">설치와 첫 실행</a></li><li><a href="./">첫 책 만들기</a></li><li><a href="screen">화면 둘러보기</a></li><li><a href="import">원고 불러오기</a></li><li><a href="pages">페이지와 목차</a></li><li><a href="text">글 꾸미기</a></li><li><a href="objects">그림·표·텍스트 상자·가로줄</a></li><li><a href="notes">주석·링크·책갈피</a></li><li><a href="bookinfo">표지·메타데이터·판권</a></li><li><a href="check">미리보기와 파일 검수</a></li><li><a href="export" aria-current="page">EPUB과 PDF로 내보내기</a><ol><li><a href="#epub">EPUB으로 내보내기</a></li><li><a href="#pdf">PDF로 내보내기</a></li><li><a href="#다시내보내기">고쳐서 다시 내보내기</a></li></ol></li><li><a href="code">코드 보기</a></li><li><a href="save">저장과 백업</a></li><li><a href="help">문제가 생겼을 때</a></li><li><a href="keys">단축키 모음</a></li></ul></nav><article><header class="page-head"><h1>EPUB과 PDF로 내보내기</h1></header><p class="lead">내보내기를 누르면 책을 조립하고 전자책 표준 검사까지 마친 파일이 만들어집니다.</p>
+
+<section class="step" id="epub"><h2><i>1</i>EPUB으로 내보내기</h2>
+<div class="shot side"><ol><li><i></i><span>오른쪽 위의 <b class="ui">EPUB 내보내기</b>를 누르면 프로젝트를 저장하고 책을 만들어 검사합니다.</span></li>
+<li><i></i><span>전자책 표준 검사에서 오류와 경고가 하나도 없으면 저장할 곳을 묻습니다. 파일 이름과 위치를 정하면 이 창이 뜹니다.</span></li>
+<li><i></i><span>서점에 낼 때 채워야 할 정보가 있으면 이 창에서 알려 줍니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="내보내기 완료 창 크게 보기"><img src="../img/export.webp" width="608" height="344" alt="내보내기 완료 창" loading="lazy"></button></figure></div>
+<p><b class="ui">내보낸 책 보기</b>를 누르면 완성된 책을 바로 펼쳐 볼 수 있습니다.</p>
+</section>
+
+<section class="step" id="pdf"><h2><i>2</i>PDF로 내보내기</h2>
+<p>EPUB으로 내보낸 다음 완료 창에서 <b class="ui">PDF로도 내보내기</b>를 누릅니다. 창을 닫았다면 <b class="ui">파일</b> 화면의 <b class="ui">PDF로 내보내기</b>를 고르고, 오른쪽에 나오는 같은 이름의 단추를 누릅니다.</p>
+<div class="shot side"><ol><li><i></i><span>판형을 고릅니다. 처음에는 신국판(152×225mm)이고, 그다음부터는 지난번에 고른 값이 나옵니다. 크기를 직접 적을 수도 있습니다.</span></li>
+<li><i></i><span>여백과 쪽 번호의 자리를 정하고 <b class="ui">PDF 저장</b>을 누릅니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="PDF로 내보내기 창 크게 보기"><img src="../img/pdf.webp" width="508" height="379" alt="PDF로 내보내기 창" loading="lazy"></button></figure></div>
+<p class="tip">PDF는 방금 내보낸 EPUB과 같은 내용으로 만들어집니다. 그 뒤에 글을 고쳤거나 책을 닫았다가 다시 열었다면 EPUB부터 다시 내보내세요.</p>
+</section>
+
+<section class="step" id="다시내보내기"><h2><i>3</i>고쳐서 다시 내보내기</h2>
+<p>ePub Studio에서 EPUB 파일은 읽기만 할 수 있습니다. 고칠 때는 프로젝트 파일(.epp)을 열어 고치고 다시 내보내면 됩니다. 그래서 책을 다 만든 뒤에도 프로젝트 파일은 꼭 보관해 두세요.</p>
+</section>
+</article></div></main>
+<footer><p>Copyright © 2027 첫번째펭귄랩스. All rights reserved.</p><p>의견 보내기: <a href="mailto:1stpenguin.epub@gmail.com">1stpenguin.epub@gmail.com</a></p></footer>
+<dialog id="big"><button type="button" aria-label="닫기">✕</button><div></div></dialog>
+<script src="../assets/search.js"></script>
+<script src="../assets/site.js"></script>
+</body>
+</html>

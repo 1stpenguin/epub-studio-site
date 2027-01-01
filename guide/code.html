@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>코드 보기 - ePub Studio 사용 안내</title>
+<meta name="description" content="책 파일의 코드를 보고 고치기">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{document.documentElement.dataset.os=localStorage.getItem("os")||(/Mac|iPhone|iPad/.test(navigator.userAgent)?"mac":"win")}catch(e){document.documentElement.dataset.os="win"}</script>
+</head>
+<body data-base="../">
+<header class="top">
+  <a class="brand" href="../">ePub Studio</a>
+  <nav><a href="../guide/" aria-current="page">사용 안내</a><a href="../rules">제작 규칙</a></nav>
+  <div class="find"><input id="q" type="search" placeholder="사용법 찾기" aria-label="사용법 찾기" autocomplete="off"><div id="hits" hidden></div><p id="found" class="sr" role="status"></p></div>
+  <div class="os" role="group" aria-label="단축키 표시"><button type="button" data-os="win">윈도우</button><button type="button" data-os="mac">맥</button></div>
+</header>
+<main><div class="guide"><nav class="side-nav" aria-label="사용 안내"><ul><li><a href="install">설치와 첫 실행</a></li><li><a href="./">첫 책 만들기</a></li><li><a href="screen">화면 둘러보기</a></li><li><a href="import">원고 불러오기</a></li><li><a href="pages">페이지와 목차</a></li><li><a href="text">글 꾸미기</a></li><li><a href="objects">그림·표·텍스트 상자·가로줄</a></li><li><a href="notes">주석·링크·책갈피</a></li><li><a href="bookinfo">표지·메타데이터·판권</a></li><li><a href="check">미리보기와 파일 검수</a></li><li><a href="export">EPUB과 PDF로 내보내기</a></li><li><a href="code" aria-current="page">코드 보기</a><ol><li><a href="#열기">코드 열기</a></li><li><a href="#고치기">코드에서 고치기</a></li><li><a href="#못고치는것">코드로 고칠 수 없는 것</a></li></ol></li><li><a href="save">저장과 백업</a></li><li><a href="help">문제가 생겼을 때</a></li><li><a href="keys">단축키 모음</a></li></ul></nav><article><header class="page-head"><h1>코드 보기</h1></header><p class="lead">책이 실제로 어떤 코드로 만들어지는지 보고, 필요하면 그 자리에서 고칩니다. 코드를 몰라도 책을 만드는 데는 지장이 없습니다.</p>
+
+<section class="step" id="열기"><h2><i>1</i>코드 열기</h2>
+<p><b class="ui">보기</b> 탭의 <b class="ui">코드 보기</b>를 누릅니다.</p>
+<div class="shot"><ol><li data-n="1"><i>1</i><span>지금 페이지의 코드입니다. 커서가 있는 문단은 바탕색으로 표시됩니다. 여기 보이는 코드가 그대로 책에 들어갑니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="편집 화면 옆에 코드를 연 화면 크게 보기"><img src="../img/code.webp" width="1480" height="868" alt="편집 화면 옆에 코드를 연 화면" loading="lazy"><span class="mark" data-n="1" style="left:68.92%;top:19.82%;width:31.08%;height:76.96%"><i>1</i></span></button></figure></div>
+<p>다른 페이지의 코드를 보려면 책 탐색기에서 그 페이지를 누릅니다. CSS 파일, 책 정보 파일(opf), 목차 파일(ncx)은 책 탐색기를 <b class="ui">파일</b>로 바꾸고 이름을 누르면 열립니다.</p>
+</section>
+
+<section class="step" id="고치기"><h2><i>2</i>코드에서 고치기</h2>
+<p>코드를 고치면 편집 화면에 바로 나타나고, 편집 화면에서 고치면 코드가 따라 바뀝니다. <span class="key win"><kbd>Ctrl</kbd><kbd>Z</kbd></span><span class="key mac"><kbd>⌘</kbd><kbd>Z</kbd></span>도 함께 쓰입니다.</p>
+<p>태그를 닫지 않았거나 이 앱에서 쓸 수 없는 코드를 적으면 이유가 표시되고, 고칠 때까지 원고에는 반영되지 않습니다. 원고가 망가질 걱정은 하지 않아도 됩니다.</p>
+</section>
+
+<section class="step" id="못고치는것"><h2><i>3</i>코드로 고칠 수 없는 것</h2>
+<p>책 전체의 모양을 정하는 CSS 파일, 책 정보 파일, 목차 파일, 주석을 모은 파일은 볼 수만 있습니다. 목차는 책 탐색기에서 제목이나 단계를 고치면 바뀝니다.</p>
+<p>불러오기 표시가 남은 페이지는 표시를 모두 지운 뒤에 코드를 고칠 수 있습니다.</p>
+<p>새 주석도 코드로는 만들 수 없으니 <b class="ui">주석</b> 단추를 쓰세요. 편집 화면에서 할 수 없는 일은 코드로도 할 수 없습니다.</p>
+</section>
+</article></div></main>
+<footer><p>Copyright © 2027 첫번째펭귄랩스. All rights reserved.</p><p>의견 보내기: <a href="mailto:1stpenguin.epub@gmail.com">1stpenguin.epub@gmail.com</a></p></footer>
+<dialog id="big"><button type="button" aria-label="닫기">✕</button><div></div></dialog>
+<script src="../assets/search.js"></script>
+<script src="../assets/site.js"></script>
+</body>
+</html>

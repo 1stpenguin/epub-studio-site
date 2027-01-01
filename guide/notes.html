@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>주석·링크·책갈피 - ePub Studio 사용 안내</title>
+<meta name="description" content="주석 달기, 책 안에서 이동하는 링크, 책갈피와 id">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{document.documentElement.dataset.os=localStorage.getItem("os")||(/Mac|iPhone|iPad/.test(navigator.userAgent)?"mac":"win")}catch(e){document.documentElement.dataset.os="win"}</script>
+</head>
+<body data-base="../">
+<header class="top">
+  <a class="brand" href="../">ePub Studio</a>
+  <nav><a href="../guide/" aria-current="page">사용 안내</a><a href="../rules">제작 규칙</a></nav>
+  <div class="find"><input id="q" type="search" placeholder="사용법 찾기" aria-label="사용법 찾기" autocomplete="off"><div id="hits" hidden></div><p id="found" class="sr" role="status"></p></div>
+  <div class="os" role="group" aria-label="단축키 표시"><button type="button" data-os="win">윈도우</button><button type="button" data-os="mac">맥</button></div>
+</header>
+<main><div class="guide"><nav class="side-nav" aria-label="사용 안내"><ul><li><a href="install">설치와 첫 실행</a></li><li><a href="./">첫 책 만들기</a></li><li><a href="screen">화면 둘러보기</a></li><li><a href="import">원고 불러오기</a></li><li><a href="pages">페이지와 목차</a></li><li><a href="text">글 꾸미기</a></li><li><a href="objects">그림·표·텍스트 상자·가로줄</a></li><li><a href="notes" aria-current="page">주석·링크·책갈피</a><ol><li><a href="#주석켜기">주석 켜기</a></li><li><a href="#주석달기">주석 달기</a></li><li><a href="#링크">링크 넣기</a></li><li><a href="#책갈피">책갈피 꽂기</a></li><li><a href="#끊어진링크">끊어진 링크 고치기</a></li><li><a href="#책갈피와id">시길이나 HTML에서 id를 쓰셨다면</a></li></ol></li><li><a href="bookinfo">표지·메타데이터·판권</a></li><li><a href="check">미리보기와 파일 검수</a></li><li><a href="export">EPUB과 PDF로 내보내기</a></li><li><a href="code">코드 보기</a></li><li><a href="save">저장과 백업</a></li><li><a href="help">문제가 생겼을 때</a></li><li><a href="keys">단축키 모음</a></li></ul></nav><article><header class="page-head"><h1>주석·링크·책갈피</h1></header><p class="lead">독자가 누르면 설명을 보거나 책 안의 다른 곳으로 옮겨 가게 만듭니다.</p>
+
+<section class="step" id="주석켜기"><h2><i>1</i>주석 켜기</h2>
+<p>주석은 처음에 꺼져 있습니다. <b class="ui">주석</b> 단추 옆의 ▾를 눌러 켭니다. 주석이 든 원고를 불러오면 저절로 켜집니다.</p>
+<div class="shot side"><ol><li><i></i><span><b class="ui">주석 사용</b>에 체크합니다.</span></li>
+<li><i></i><span>주석을 책 맨 뒤에 모을지, 각 페이지나 각 장의 끝에 둘지 고릅니다.</span></li>
+<li><i></i><span>번호 모양을 고릅니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="주석 설정 크게 보기"><img src="../img/note-settings.webp" width="284" height="146" alt="주석 설정" loading="lazy"></button></figure></div>
+</section>
+
+<section class="step" id="주석달기"><h2><i>2</i>주석 달기</h2>
+<p>설명을 붙일 말 바로 뒤에 커서를 두고 <span class="key win"><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>F</kbd></span><span class="key mac"><kbd>⌥</kbd><kbd>⌘</kbd><kbd>F</kbd></span>를 누릅니다.</p>
+<div class="shot"><ol><li data-n="1"><i>1</i><span>커서 자리에 번호가 생깁니다. 번호는 순서대로 저절로 매겨집니다.</span></li>
+<li data-n="2"><i>2</i><span>설명을 적습니다. 주석 하나에 2,000자까지 쓸 수 있습니다. 더 길거나 비어 있으면 내보낼 수 없습니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="주석 번호와 내용 칸 크게 보기"><img src="../img/note.webp" width="1480" height="868" alt="주석 번호와 내용 칸" loading="lazy"><span class="mark" data-n="1" style="left:54.22%;top:58.89%;width:1.25%;height:4.38%"><i>1</i></span><span class="mark" data-n="2" style="left:79.8%;top:23.27%;width:20.2%;height:18.52%"><i>2</i></span></button></figure></div>
+<p class="tip">번호를 지우면 내용도 함께 지워지고, 뒤의 번호가 하나씩 당겨집니다. 주석을 각 페이지나 각 장의 끝에 두면 번호도 페이지나 장마다 1부터 다시 시작합니다.</p>
+</section>
+
+<section class="step" id="링크"><h2><i>3</i>링크 넣기</h2>
+<p>"3장을 보세요"처럼 눌러서 옮겨 갈 글자를 고르고 <span class="key win"><kbd>Ctrl</kbd><kbd>K</kbd></span><span class="key mac"><kbd>⌘</kbd><kbd>K</kbd></span>를 누릅니다.</p>
+<div class="shot"><ol><li data-n="1"><i>1</i><span>글자를 고른 상태에서 <b class="ui">링크</b>를 눌러도 됩니다.</span></li>
+<li data-n="2"><i>2</i><span>갈 곳을 고릅니다. 책의 페이지와 책갈피가 모두 나옵니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="링크로 연결할 곳을 고르는 목록 크게 보기"><img src="../img/link.webp" width="1480" height="326" alt="링크로 연결할 곳을 고르는 목록" loading="lazy"><span class="mark" data-n="1" style="left:61.29%;top:12.98%;width:6.24%;height:8.6%"><i>1</i></span><span class="mark" data-n="2" style="left:61.29%;top:22.81%;width:18.92%;height:77.19%"><i>2</i></span></button></figure></div>
+<p class="tip">인터넷 주소로 가는 링크는 넣을 수 없습니다. 이유는 <a href="../rules#뺀기능">제작 규칙</a>에 있습니다.</p>
+</section>
+
+<section class="step" id="책갈피"><h2><i>4</i>책갈피 꽂기</h2>
+<p>링크는 보통 페이지의 맨 앞으로 갑니다. 페이지 중간의 정해진 곳으로 보내려면 그 자리에 책갈피를 먼저 꽂습니다.</p>
+<div class="shot"><ol><li data-n="1"><i>1</i><span>도착할 자리에 커서를 두고 <b class="ui">책갈피</b>를 누릅니다. 편집 화면에만 작은 표식이 보이고, 독자에게는 보이지 않습니다.</span></li>
+<li data-n="2"><i>2</i><span>알아보기 쉬운 이름을 적습니다.</span></li>
+<li data-n="3"><i>3</i><span>이 책갈피로 오는 링크가 여기에 모입니다. 아직 없다면 링크를 넣을 때 이 책갈피를 고르면 됩니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="책갈피와 상세 설정 창 크게 보기"><img src="../img/bookmark.webp" width="1480" height="868" alt="책갈피와 상세 설정 창" loading="lazy"><span class="mark" data-n="1" style="left:26.05%;top:52.87%;width:42.97%;height:10.83%"><i>1</i></span><span class="mark" data-n="2" style="left:79.8%;top:23.27%;width:20.2%;height:12.74%"><i>2</i></span><span class="mark" data-n="3" style="left:79.8%;top:36.01%;width:20.2%;height:12.03%"><i>3</i></span></button></figure></div>
+</section>
+
+<section class="step" id="끊어진링크"><h2><i>5</i>끊어진 링크 고치기</h2>
+<p>링크가 가리키던 페이지나 책갈피를 지우면 링크만 남아 갈 곳이 없어집니다. 그대로 두면 책을 내보낼 수 없습니다.</p>
+<p>남은 링크를 마우스 오른쪽 단추로 누르고 <b class="ui">링크 수정</b>에서 갈 곳을 다시 고르거나, <b class="ui">링크 삭제</b>를 누릅니다. 링크를 삭제해도 글자는 그대로 있습니다.</p>
+</section>
+
+<section class="step" id="책갈피와id"><h2><i>6</i>시길이나 HTML에서 id를 쓰셨다면</h2>
+<p>본문의 한 자리에 id를 달고 <code>href="#..."</code>로 찾아가게 하던 일을, 여기서는 책갈피와 링크가 대신합니다. 책갈피를 꽂으면 책 파일의 그 자리에 빈 <code>&lt;span id="an1"&gt;&lt;/span&gt;</code>이 들어가고, 링크는 그 id를 가리킵니다. <b class="ui">코드 보기</b>에서 직접 볼 수 있습니다.</p>
+<p>다른 점은 id를 손으로 짓지 않는다는 것입니다. 겹치지 않는 id를 앱이 붙입니다. 상세 설정에 적는 책갈피 이름은 링크를 넣을 때 알아보기 위한 것이라 책에 실리지 않고, 바꿔도 링크가 끊어지지 않습니다.</p>
+</section>
+</article></div></main>
+<footer><p>Copyright © 2027 첫번째펭귄랩스. All rights reserved.</p><p>의견 보내기: <a href="mailto:1stpenguin.epub@gmail.com">1stpenguin.epub@gmail.com</a></p></footer>
+<dialog id="big"><button type="button" aria-label="닫기">✕</button><div></div></dialog>
+<script src="../assets/search.js"></script>
+<script src="../assets/site.js"></script>
+</body>
+</html>
