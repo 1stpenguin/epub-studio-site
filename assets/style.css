@@ -30,7 +30,7 @@ a{color:var(--accent)}img{display:block;max-width:100%;height:auto}h1,h2{line-he
 .how,.does{max-width:1240px;margin:0 auto;padding:80px 32px 0}.how h2,.does h2{margin:0 0 24px;font-size:28px}
 .path{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.path a{color:inherit;text-decoration:none}.path img{width:100%;aspect-ratio:1.73;object-fit:cover;border:1px solid var(--line);border-radius:10px;margin-bottom:16px}.path b,.path span{display:block}.path b{font-size:19px}.path span{color:var(--soft);font-size:16px}.path a:hover b{color:var(--accent)}
 .does h2{margin-bottom:12px}.does ul{margin:0;padding-left:1.2em}.does li{margin:6px 0}
-footer{margin-top:96px;padding:28px 32px;border-top:1px solid var(--line);color:var(--soft);font-size:14px;text-align:center}footer p{margin:0}
+footer{margin-top:96px;padding:28px 32px;border-top:1px solid var(--line);color:var(--soft);font-size:14px;text-align:center}footer p{margin:0;text-wrap:balance}
 
 /* 사용 안내 */
 .guide{display:grid;grid-template-columns:250px minmax(0,1fr);max-width:1360px;margin:0 auto}
