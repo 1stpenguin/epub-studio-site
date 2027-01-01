@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>원고 불러오기 - ePub Studio 사용 안내</title>
+<title>원고 불러오기 - ePub Studio 사용법 안내</title>
 <meta name="description" content="워드·한글·텍스트 원고와 EPUB 파일 열기">
 <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="../assets/icon-192.png" type="image/png" sizes="192x192">
@@ -12,13 +12,14 @@
 <script>try{document.documentElement.dataset.os=localStorage.getItem("os")||(/Mac|iPhone|iPad/.test(navigator.userAgent)?"mac":"win")}catch(e){document.documentElement.dataset.os="win"}</script>
 </head>
 <body data-base="../">
+<div class="strip"><a href="https://www.1stpenguinlabs.com/" target="_blank" rel="noopener">첫번째펭귄랩스 바로가기<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M4 3h5v5"/></svg></a></div>
 <header class="top">
   <a class="brand" href="../">ePub Studio</a>
-  <nav><a href="../guide/" aria-current="page">사용 안내</a><a href="../rules">제작 규칙</a></nav>
+  <nav><a href="../rules">제작 규칙</a><a href="../guide/" aria-current="page">사용법 안내</a></nav>
   <div class="find"><input id="q" type="search" placeholder="키워드 검색" aria-label="키워드 검색" autocomplete="off"><div id="hits" hidden></div><p id="found" class="sr" role="status"></p></div>
   <div class="os" role="group" aria-label="단축키 표시"><button type="button" data-os="win">윈도우</button><button type="button" data-os="mac">맥</button></div>
 </header>
-<main><div class="guide"><nav class="side-nav" aria-label="사용 안내"><ul><li><a href="install">설치와 첫 실행</a></li><li><a href="./">첫 책 만들기</a></li><li><a href="screen">화면 둘러보기</a></li><li><a href="import" aria-current="page">원고 불러오기</a><ol><li><a href="#파일고르기">가져올 수 있는 파일</a></li><li><a href="#가져오는것">무엇이 따라오나요</a></li><li><a href="#불러오기표시">노란 표시가 보일 때</a></li><li><a href="#복사해붙이기">일부만 복사해 붙이기</a></li><li><a href="#epub보기">EPUB 파일 열어 보기</a></li></ol></li><li><a href="pages">페이지와 목차</a></li><li><a href="text">글 꾸미기</a></li><li><a href="objects">그림·표·텍스트 상자·가로줄</a></li><li><a href="notes">주석·링크·책갈피</a></li><li><a href="bookinfo">표지·메타데이터·판권</a></li><li><a href="check">미리보기와 파일 검수</a></li><li><a href="export">EPUB과 PDF로 내보내기</a></li><li><a href="code">코드 보기</a></li><li><a href="save">저장과 백업</a></li><li><a href="help">문제가 생겼을 때</a></li><li><a href="keys">단축키 모음</a></li></ul></nav><article><header class="page-head"><h1>원고 불러오기</h1></header><p class="lead">이미 쓴 원고가 있다면 가져와 이어서 만듭니다. 원고 파일은 바뀌지 않습니다.</p>
+<main><div class="guide"><nav class="side-nav" aria-label="사용법 안내"><ul><li><a href="install">설치와 첫 실행</a></li><li><a href="./">첫 책 만들기</a></li><li><a href="screen">화면 둘러보기</a></li><li><a href="import" aria-current="page">원고 불러오기</a><ol><li><a href="#파일고르기">가져올 수 있는 파일</a></li><li><a href="#가져오는것">무엇이 따라오나요</a></li><li><a href="#불러오기표시">노란 표시가 보일 때</a></li><li><a href="#복사해붙이기">일부만 복사해 붙이기</a></li><li><a href="#epub보기">EPUB 파일 열어 보기</a></li></ol></li><li><a href="pages">페이지와 목차</a></li><li><a href="text">글 꾸미기</a></li><li><a href="objects">그림·표·텍스트 상자·가로줄</a></li><li><a href="notes">주석·링크·책갈피</a></li><li><a href="bookinfo">표지·메타데이터·판권</a></li><li><a href="check">미리보기와 파일 검수</a></li><li><a href="export">EPUB과 PDF로 내보내기</a></li><li><a href="code">코드 보기</a></li><li><a href="save">저장과 백업</a></li><li><a href="help">문제가 생겼을 때</a></li><li><a href="keys">단축키 모음</a></li></ul></nav><article><header class="page-head"><h1>원고 불러오기</h1></header><p class="lead">이미 쓴 원고가 있다면 가져와 이어서 만듭니다. 원고 파일은 바뀌지 않습니다.</p>
 
 <section class="step" id="파일고르기"><h2><i>1</i>가져올 수 있는 파일</h2>
 <div class="shot side"><ol><li data-n="1"><i>1</i><span><b class="ui">원고 불러오기</b>를 누르고 워드(.docx), 한글(.hwpx), 텍스트(.txt) 파일을 고릅니다.</span></li>
@@ -27,9 +28,9 @@
 </section>
 
 <section class="step" id="가져오는것"><h2><i>2</i>무엇이 따라오나요</h2>
-<p>글, 굵게 같은 글자 모양, 맞춤, 목록, 그림, 표, 주석이 따라옵니다. 원고 전체가 한 페이지로 들어오므로 장은 직접 나눕니다. 나누는 방법은 <a href="pages">페이지와 목차</a>에 있습니다.</p>
+<p>글, 굵게 같은 글자 모양, 맞춤, 첫 줄 들여쓰기, 목록, 그림, 표, 주석이 따라옵니다. 원고 전체가 한 페이지로 들어오므로 장은 직접 나눕니다. 나누는 방법은 <a href="pages">페이지와 목차</a>에 있습니다.</p>
 <p>원고의 제목 스타일은 저절로 장 제목이 되지 않습니다. 어디서 장을 나눌지는 만드는 사람이 정합니다.</p>
-<p>텍스트 파일은 빈 줄까지 그대로 들어오지만, 줄 앞뒤의 빈칸은 빠집니다. 시처럼 빈칸으로 자리를 맞춘 글은 불러온 뒤 확인하세요.</p>
+<p>텍스트 파일은 빈 줄까지 그대로 들어오지만, 줄 앞뒤의 빈칸은 빠지고 첫 줄 들여쓰기가 대신 들어갑니다. 시처럼 빈칸으로 자리를 맞춘 글은 불러온 뒤 확인하세요.</p>
 </section>
 
 <section class="step" id="불러오기표시"><h2><i>3</i>노란 표시가 보일 때</h2>
@@ -48,7 +49,7 @@
 <p class="tip">이 창은 읽기 전용입니다. 내가 만든 책을 고치려면 프로젝트 파일(.epp)을 열어 고치고 다시 내보내세요. 복제 방지(DRM)가 걸린 책은 열리지 않습니다.</p>
 </section>
 </article></div></main>
-<footer><p>Copyright © 2027 첫번째펭귄랩스. All rights reserved.</p><p>의견 보내기: <a href="mailto:1stpenguin.epub@gmail.com">1stpenguin.epub@gmail.com</a></p></footer>
+<footer><p>Copyright © 2027 첫번째펭귄랩스. All rights reserved.</p><p><a href="mailto:1stpenguin.epub@gmail.com">1stpenguin.epub@gmail.com</a></p></footer>
 <dialog id="big"><button type="button" aria-label="닫기">✕</button><div></div></dialog>
 <script src="../assets/search.js"></script>
 <script src="../assets/site.js"></script>

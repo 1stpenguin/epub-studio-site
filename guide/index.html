@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>첫 책 만들기 - ePub Studio 사용 안내</title>
+<title>첫 책 만들기 - ePub Studio 사용법 안내</title>
 <meta name="description" content="원고를 불러와 장을 나누고 꾸민 뒤 EPUB으로 내보내기까지">
 <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="../assets/icon-192.png" type="image/png" sizes="192x192">
@@ -12,20 +12,21 @@
 <script>try{document.documentElement.dataset.os=localStorage.getItem("os")||(/Mac|iPhone|iPad/.test(navigator.userAgent)?"mac":"win")}catch(e){document.documentElement.dataset.os="win"}</script>
 </head>
 <body data-base="../">
+<div class="strip"><a href="https://www.1stpenguinlabs.com/" target="_blank" rel="noopener">첫번째펭귄랩스 바로가기<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M4 3h5v5"/></svg></a></div>
 <header class="top">
   <a class="brand" href="../">ePub Studio</a>
-  <nav><a href="../guide/" aria-current="page">사용 안내</a><a href="../rules">제작 규칙</a></nav>
+  <nav><a href="../rules">제작 규칙</a><a href="../guide/" aria-current="page">사용법 안내</a></nav>
   <div class="find"><input id="q" type="search" placeholder="키워드 검색" aria-label="키워드 검색" autocomplete="off"><div id="hits" hidden></div><p id="found" class="sr" role="status"></p></div>
   <div class="os" role="group" aria-label="단축키 표시"><button type="button" data-os="win">윈도우</button><button type="button" data-os="mac">맥</button></div>
 </header>
-<main><div class="guide"><nav class="side-nav" aria-label="사용 안내"><ul><li><a href="install">설치와 첫 실행</a></li><li><a href="./" aria-current="page">첫 책 만들기</a><ol><li><a href="#불러오기">원고 불러오기</a></li><li><a href="#화면">화면 익히기</a></li><li><a href="#제목">장 나누기</a></li><li><a href="#꾸미기">글 꾸미기</a></li><li><a href="#그림">그림 넣기</a></li><li><a href="#표지">표지와 책 정보 채우기</a></li><li><a href="#미리보기">독자의 눈으로 보기</a></li><li><a href="#내보내기">검수하고 내보내기</a></li></ol></li><li><a href="screen">화면 둘러보기</a></li><li><a href="import">원고 불러오기</a></li><li><a href="pages">페이지와 목차</a></li><li><a href="text">글 꾸미기</a></li><li><a href="objects">그림·표·텍스트 상자·가로줄</a></li><li><a href="notes">주석·링크·책갈피</a></li><li><a href="bookinfo">표지·메타데이터·판권</a></li><li><a href="check">미리보기와 파일 검수</a></li><li><a href="export">EPUB과 PDF로 내보내기</a></li><li><a href="code">코드 보기</a></li><li><a href="save">저장과 백업</a></li><li><a href="help">문제가 생겼을 때</a></li><li><a href="keys">단축키 모음</a></li></ul></nav><article><header class="page-head"><h1>첫 책 만들기</h1></header><p class="lead">짧은 산문집 『골목 끝 빵집』을 함께 만들어 보겠습니다. 가지고 계신 원고로 따라 하셔도 됩니다. 그림에 번호가 있으면 같은 번호의 설명을 보세요.</p>
+<main><div class="guide"><nav class="side-nav" aria-label="사용법 안내"><ul><li><a href="install">설치와 첫 실행</a></li><li><a href="./" aria-current="page">첫 책 만들기</a><ol><li><a href="#불러오기">원고 불러오기</a></li><li><a href="#화면">화면 익히기</a></li><li><a href="#제목">장 나누기</a></li><li><a href="#꾸미기">글 꾸미기</a></li><li><a href="#그림">그림 넣기</a></li><li><a href="#표지">표지와 책 정보 채우기</a></li><li><a href="#미리보기">독자의 눈으로 보기</a></li><li><a href="#내보내기">검수하고 내보내기</a></li></ol></li><li><a href="screen">화면 둘러보기</a></li><li><a href="import">원고 불러오기</a></li><li><a href="pages">페이지와 목차</a></li><li><a href="text">글 꾸미기</a></li><li><a href="objects">그림·표·텍스트 상자·가로줄</a></li><li><a href="notes">주석·링크·책갈피</a></li><li><a href="bookinfo">표지·메타데이터·판권</a></li><li><a href="check">미리보기와 파일 검수</a></li><li><a href="export">EPUB과 PDF로 내보내기</a></li><li><a href="code">코드 보기</a></li><li><a href="save">저장과 백업</a></li><li><a href="help">문제가 생겼을 때</a></li><li><a href="keys">단축키 모음</a></li></ul></nav><article><header class="page-head"><h1>첫 책 만들기</h1></header><p class="lead">짧은 산문집 『골목 끝 빵집』을 함께 만들어 보겠습니다. 가지고 계신 원고로 따라 하셔도 됩니다. 그림에 번호가 있으면 같은 번호의 설명을 보세요.</p>
 <p class="files">예제 파일: <a href="../sample/bakery.docx" download="골목 끝 빵집.docx">원고(워드)</a> <a href="../sample/bakery.png" download="빵집 그림.png">본문 그림</a> <a href="../sample/cover.png" download="표지 그림.png">표지 그림</a></p>
 
 <section class="step" id="불러오기"><h2><i>1</i>원고 불러오기</h2>
 <div class="shot side"><ol><li data-n="1"><i>1</i><span>시작 화면에서 <b class="ui">원고 불러오기</b>를 누르고 워드(.docx), 한글(.hwpx), 텍스트(.txt) 파일을 고릅니다.</span></li>
 <li data-n="2"><i>2</i><span>원고 없이 처음부터 쓰려면 <b class="ui">새 책 만들기</b>를 누릅니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="ePub Studio의 시작 화면 크게 보기"><img src="../img/start.webp" width="900" height="506" alt="ePub Studio의 시작 화면" loading="lazy"><span class="mark" data-n="1" style="left:10%;top:67.26%;width:39.22%;height:14.94%"><i>1</i></span><span class="mark" data-n="2" style="left:10%;top:44.47%;width:39.22%;height:20.02%"><i>2</i></span></button></figure></div>
 <div class="shot side"><ol><li data-n="1"><i>1</i><span>가져온 문단 수를 확인하고 <b class="ui">편집 시작</b>을 누릅니다. 이어서 프로젝트 파일(.epp)을 저장할 곳을 정합니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="불러온 결과를 알려 주는 화면 크게 보기"><img src="../img/import.webp" width="640" height="371" alt="불러온 결과를 알려 주는 화면" loading="lazy"><span class="mark" data-n="1" style="left:14.53%;top:66.59%;width:15.85%;height:11.55%"><i>1</i></span></button></figure></div>
-<p class="tip">그다음부터는 저장을 신경 쓰지 않아도 됩니다. 글을 고치면 그 파일에 자동으로 저장됩니다.</p>
+<p class="tip">그다음부터는 저장을 신경 쓰지 않아도 됩니다. 글을 고치면 프로젝트 파일에 자동으로 저장됩니다.</p>
 </section>
 
 <section class="step" id="화면"><h2><i>2</i>화면 익히기</h2>
@@ -36,11 +37,10 @@
 
 <section class="step" id="제목"><h2><i>3</i>장 나누기</h2>
 <p>먼저 맨 첫 줄 "새벽 네 시의 불빛"을 클릭하고 <span class="key win"><kbd>Ctrl</kbd><kbd>1</kbd></span><span class="key mac"><kbd>⌘</kbd><kbd>1</kbd></span>을 누릅니다. 첫 줄은 이 페이지의 제목 칸으로 올라갑니다. 그다음 장부터는 제목으로 정한 줄에서 새 페이지가 시작됩니다.</p>
-<div class="shot"><ol><li data-n="1"><i>1</i><span>다음 장의 제목인 "식빵 한 덩이의 온도"를 클릭하고 <span class="key win"><kbd>Ctrl</kbd><kbd>1</kbd></span><span class="key mac"><kbd>⌘</kbd><kbd>1</kbd></span>을 누릅니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="장 제목이 될 문단에 커서를 둔 화면 크게 보기"><img src="../img/title-before.webp" width="1480" height="868" alt="장 제목이 될 문단에 커서를 둔 화면" loading="lazy"><span class="mark" data-n="1" style="left:36.18%;top:55.57%;width:42.97%;height:5.42%"><i>1</i></span></button></figure></div>
+<div class="shot"><ol><li data-n="1"><i>1</i><span>다음 장의 제목인 "식빵 한 덩이의 온도"를 클릭하고 <span class="key win"><kbd>Ctrl</kbd><kbd>1</kbd></span><span class="key mac"><kbd>⌘</kbd><kbd>1</kbd></span>을 누릅니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="장 제목이 될 문단에 커서를 둔 화면 크게 보기"><img src="../img/title-before.webp" width="1480" height="868" alt="장 제목이 될 문단에 커서를 둔 화면" loading="lazy"><span class="mark" data-n="1" style="left:36.18%;top:55.56%;width:42.97%;height:5.42%"><i>1</i></span></button></figure></div>
 <div class="shot"><ol><li data-n="1"><i>1</i><span>책 탐색기에 새 줄이 생깁니다. 목차에도 이 순서와 이름으로 들어갑니다.</span></li>
 <li data-n="2"><i>2</i><span>방금 고른 줄이 새 페이지의 제목이 되었습니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="장이 새 페이지로 나뉜 화면 크게 보기"><img src="../img/title-after.webp" width="1480" height="868" alt="장이 새 페이지로 나뉜 화면" loading="lazy"><span class="mark right" data-n="1" style="left:0%;top:33.99%;width:16.22%;height:3%"><i>1</i></span><span class="mark" data-n="2" style="left:36.18%;top:54.26%;width:42.97%;height:8.11%"><i>2</i></span></button></figure></div>
 <p>"비 오는 날의 손님"도 같은 방법으로 나눕니다.</p>
-<p>단축키가 익숙하지 않다면 그 줄을 마우스 오른쪽 단추로 누르고 <b class="ui">제목 1</b>을 고르세요.</p>
 <p class="tip">장 아래의 작은 제목은 <span class="key win"><kbd>Ctrl</kbd><kbd>2</kbd></span><span class="key mac"><kbd>⌘</kbd><kbd>2</kbd></span>, 그보다 더 작은 제목은 <span class="key win"><kbd>Ctrl</kbd><kbd>3</kbd></span><span class="key mac"><kbd>⌘</kbd><kbd>3</kbd></span>입니다. 잘못 나눴다면 <span class="key win"><kbd>Ctrl</kbd><kbd>Z</kbd></span><span class="key mac"><kbd>⌘</kbd><kbd>Z</kbd></span>로 되돌리세요.</p>
 </section>
 
@@ -54,14 +54,14 @@
 <section class="step" id="그림"><h2><i>5</i>그림 넣기</h2>
 <div class="shot"><ol><li data-n="1"><i>1</i><span>그림이 들어갈 자리를 클릭하고 <b class="ui">그림</b>을 눌러 파일을 고릅니다.</span></li>
 <li data-n="2"><i>2</i><span>모서리의 동그라미를 끌면 크기가 바뀝니다.</span></li>
-<li data-n="3"><i>3</i><span>그림을 고르면 오른쪽에 상세 설정이 열립니다. 너비와 위치, 테두리를 숫자로 맞출 수 있습니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="그림을 넣고 상세 설정 창을 연 화면 크게 보기"><img src="../img/image.webp" width="1480" height="868" alt="그림을 넣고 상세 설정 창을 연 화면" loading="lazy"><span class="mark" data-n="1" style="left:50.88%;top:9.71%;width:4.91%;height:3.23%"><i>1</i></span><span class="mark" data-n="2" style="left:26.05%;top:36.29%;width:42.97%;height:43.96%"><i>2</i></span><span class="mark" data-n="3" style="left:79.73%;top:19.82%;width:20.27%;height:76.96%"><i>3</i></span></button></figure></div>
+<li data-n="3"><i>3</i><span>그림을 고르면 오른쪽에 상세 설정이 열립니다. 너비와 위치, 테두리를 숫자로 맞출 수 있습니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="그림을 넣고 상세 설정 창을 연 화면 크게 보기"><img src="../img/image.webp" width="1480" height="868" alt="그림을 넣고 상세 설정 창을 연 화면" loading="lazy"><span class="mark" data-n="1" style="left:50.88%;top:9.71%;width:4.91%;height:3.23%"><i>1</i></span><span class="mark" data-n="2" style="left:26.05%;top:36.3%;width:42.97%;height:43.96%"><i>2</i></span><span class="mark" data-n="3" style="left:79.73%;top:19.82%;width:20.27%;height:76.96%"><i>3</i></span></button></figure></div>
 <p class="tip"><b class="ui">대체 텍스트</b>에는 그림을 말로 설명해 적습니다. 화면을 소리로 듣는 독자에게 이 글이 읽힙니다.</p>
 </section>
 
 <section class="step" id="표지"><h2><i>6</i>표지와 책 정보 채우기</h2>
 <p>표지는 꼭 있어야 합니다. 표지가 없으면 책을 내보낼 수 없습니다.</p>
 <div class="shot"><ol><li data-n="1"><i>1</i><span>책 탐색기 맨 위의 <b class="ui">표지</b>를 누릅니다.</span></li>
-<li data-n="2"><i>2</i><span>빈 표지 자리를 눌러 JPG나 PNG 파일을 고릅니다. 긴 쪽이 1,200픽셀 이상이어야 합니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="표지를 넣은 화면 크게 보기"><img src="../img/cover.webp" width="1480" height="868" alt="표지를 넣은 화면" loading="lazy"><span class="mark right" data-n="1" style="left:0%;top:28%;width:16.22%;height:3%"><i>1</i></span><span class="mark" data-n="2" style="left:42.41%;top:23.96%;width:30.51%;height:69.3%"><i>2</i></span></button></figure></div>
+<li data-n="2"><i>2</i><span>빈 표지 자리를 눌러 JPG나 PNG 파일을 고릅니다. 긴 쪽이 1,200픽셀 이상이어야 합니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="표지를 넣은 화면 크게 보기"><img src="../img/cover.webp" width="1480" height="868" alt="표지를 넣은 화면" loading="lazy"><span class="mark right" data-n="1" style="left:0%;top:28%;width:16.22%;height:3%"><i>1</i></span><span class="mark" data-n="2" style="left:42.53%;top:23.96%;width:30.29%;height:68.77%"><i>2</i></span></button></figure></div>
 <div class="shot side"><ol><li><i></i><span><b class="ui">보기</b> 탭의 <b class="ui">메타데이터</b>를 누르고 제목, 지은이, 펴낸곳, 발행일을 적습니다.</span></li>
 <li><i></i><span>아직 ISBN을 받지 않았다면 <b class="ui">아직 ISBN이 없습니다</b>에 체크합니다. 번호를 받으면 체크를 풀고 적은 뒤 다시 내보냅니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="메타데이터 창 크게 보기"><img src="../img/meta.webp" width="608" height="693" alt="메타데이터 창" loading="lazy"></button></figure></div>
 </section>
@@ -69,7 +69,8 @@
 <section class="step" id="미리보기"><h2><i>7</i>독자의 눈으로 보기</h2>
 <div class="shot"><ol><li data-n="1"><i>1</i><span><b class="ui">보기</b> 탭의 <b class="ui">미리보기</b>를 누릅니다.</span></li>
 <li data-n="2"><i>2</i><span>스마트폰에서 읽는 모습이 나옵니다. 태블릿으로 바꿔 볼 수도 있습니다.</span></li>
-<li data-n="3"><i>3</i><span>책 화면의 오른쪽을 누르면 다음 쪽, 왼쪽을 누르면 이전 쪽입니다. 왼쪽의 종이에서 글을 고치면 미리보기도 따라 바뀝니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="편집 화면 옆에 미리보기를 연 화면 크게 보기"><img src="../img/preview.webp" width="1480" height="868" alt="편집 화면 옆에 미리보기를 연 화면" loading="lazy"><span class="mark right" data-n="1" style="left:0.88%;top:9.59%;width:4.14%;height:7.14%"><i>1</i></span><span class="mark" data-n="2" style="left:69.59%;top:24.19%;width:5.83%;height:3.13%"><i>2</i></span><span class="mark" data-n="3" style="left:76.48%;top:40.42%;width:15.96%;height:48.39%"><i>3</i></span></button></figure></div>
+<li data-n="3"><i>3</i><span>책 화면의 오른쪽을 누르면 다음 쪽, 왼쪽을 누르면 이전 쪽입니다. 왼쪽의 종이에서 글을 고치면 미리보기도 따라 바뀝니다.</span></li>
+<li data-n="4"><i>4</i><span>막대를 끌면 화면이 그림처럼 커지거나 작아집니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="편집 화면 옆에 미리보기를 연 화면 크게 보기"><img src="../img/preview.webp" width="1480" height="868" alt="편집 화면 옆에 미리보기를 연 화면" loading="lazy"><span class="mark right" data-n="1" style="left:0.88%;top:9.59%;width:4.14%;height:7.14%"><i>1</i></span><span class="mark" data-n="2" style="left:69.59%;top:24.19%;width:5.83%;height:3.13%"><i>2</i></span><span class="mark" data-n="3" style="left:77.01%;top:40.42%;width:14.9%;height:45.16%"><i>3</i></span><span class="mark" data-n="4" style="left:68.92%;top:93.55%;width:31.08%;height:3.23%"><i>4</i></span></button></figure></div>
 </section>
 
 <section class="step" id="내보내기"><h2><i>8</i>검수하고 내보내기</h2>
@@ -79,7 +80,7 @@
 <li><i></i><span>완료 창이 뜨면 전자책이 만들어진 것입니다. <b class="ui">내보낸 책 보기</b>로 바로 펼쳐 볼 수 있습니다.</span></li></ol><figure><button type="button" class="zoom" aria-label="내보내기 완료 창 크게 보기"><img src="../img/export.webp" width="608" height="344" alt="내보내기 완료 창" loading="lazy"></button></figure></div>
 </section>
 </article></div></main>
-<footer><p>Copyright © 2027 첫번째펭귄랩스. All rights reserved.</p><p>의견 보내기: <a href="mailto:1stpenguin.epub@gmail.com">1stpenguin.epub@gmail.com</a></p></footer>
+<footer><p>Copyright © 2027 첫번째펭귄랩스. All rights reserved.</p><p><a href="mailto:1stpenguin.epub@gmail.com">1stpenguin.epub@gmail.com</a></p></footer>
 <dialog id="big"><button type="button" aria-label="닫기">✕</button><div></div></dialog>
 <script src="../assets/search.js"></script>
 <script src="../assets/site.js"></script>
