@@ -35,7 +35,7 @@ if (location.protocol === "file:") document.addEventListener("click", (e) => {
   a.pathname += a.pathname.endsWith("/") ? "index.html" : ".html";
 }, true);
 
-// 사용법 찾기
+// 키워드 검색 — 첫 화면, 제작 규칙, 사용 안내의 모든 글에서
 const q = document.getElementById("q");
 const hits = document.getElementById("hits");
 const said = document.getElementById("found");
@@ -46,7 +46,7 @@ q.addEventListener("input", () => {
   hits.hidden = words.length === 0;
   if (!words.length) return;
   const found = window.SITE_INDEX.filter((s) => words.every((w) => `${s.title} ${s.page} ${s.text} ${s.more}`.toLowerCase().includes(w)))
-    .sort((a, b) => b.title.toLowerCase().includes(words[0]) - a.title.toLowerCase().includes(words[0])).slice(0, 8);
+    .sort((a, b) => b.title.toLowerCase().includes(words[0]) - a.title.toLowerCase().includes(words[0]));
   for (const s of found) {
     const a = document.createElement("a");
     a.href = base + s.url;
