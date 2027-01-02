@@ -74,10 +74,25 @@ document.querySelector(".find").addEventListener("keydown", (e) => {
 const links = [...document.querySelectorAll(".side-nav ol a")];
 if (links.length) {
   const steps = [...document.querySelectorAll(".step")];
+  // 눌러서 간 단계는 읽는 사람이 직접 움직일 때까지 그대로 둔다 (맨 아래 단계들은 화면 위까지 올라오지 못한다)
+  let picked = null;
   const mark = () => {
-    const now = steps.filter((s) => s.getBoundingClientRect().top < 160).pop() || steps[0];
+    // 끝에 가까워질수록 기준선을 화면 아래로 내려, 마지막 단계까지 차례로 표시되게 한다
+    const view = document.documentElement.clientHeight;
+    const max = document.documentElement.scrollHeight - view;
+    const near = max > 0 ? Math.max(0, 1 - (max - scrollY) / Math.min(view, max)) : 0;
+    const line = 160 + (view - 160) * near;
+    const now = picked || steps.filter((s) => s.getBoundingClientRect().top < line).pop() || steps[0];
     links.forEach((a) => a.classList.toggle("now", decodeURIComponent(a.hash.slice(1)) === now.id));
   };
+  const pick = (hash) => {
+    picked = steps.find((s) => s.id === decodeURIComponent(hash.slice(1))) || null;
+    mark();
+  };
+  links.forEach((a) => a.addEventListener("click", () => pick(a.hash)));
+  addEventListener("hashchange", () => pick(location.hash));
+  for (const type of ["wheel", "touchmove", "keydown", "pointerdown"]) addEventListener(type, () => { picked = null; }, { passive: true });
   addEventListener("scroll", mark, { passive: true });
+  if (location.hash) pick(location.hash);
   mark();
 }
